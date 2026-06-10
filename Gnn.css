@@ -1,0 +1,154 @@
+body {
+  background: url("TIKI3.png");
+  background-size: cover;  
+  width: 1050px;
+  height: 1000px;
+  background-repeat: no-repeat; 
+  background-color: darkblue;
+}
+
+.ook {
+  width: inherit;
+  height: 50px;
+  margin-left: 300px;
+  margin-top: 50px;
+  z-index: 10;
+  display: inline-flex;
+  gap: 40px;
+}
+
+button {
+  width: 170px;
+  font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+  font-size: small;
+  font-weight: bold;
+  background-color: black;
+  color: aqua;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;  
+}
+
+@keyframes infinitespin {
+    0% {
+        transform: rotateY(0deg);
+    }
+    100% {
+        transform: rotateY(180deg);
+    }
+}
+
+.jjj {
+    perspective: 3000px;
+}
+
+.jjj img {
+    animation: infinitespin 10s linear infinite;
+}
+
+h1 {
+  font-family: "Inter", "Helvetica", sans-serif;
+  margin-left: 600px;
+}
+
+img {
+  height: 200px;
+  width: 220px;
+  margin-top: -100px;
+}
+
+.act:hover {
+  background-color: #2980b9;
+  color: #f0f0f0;
+  box-shadow: 0 0 10px #00f2fe, 0 0 20px #00f2fe, 0 0 40px #00f2fe;
+}
+
+p{
+  font-weight: bold;
+  font-size: 50px;
+  position: absolute;
+
+  
+  color: white;
+  overflow: hidden; 
+  letter-spacing:2px;
+  white-space: nowrap; 
+  margin: 0 auto; 
+  margin-left: 150px;
+
+  margin-top: 200px;
+  animation: 
+  
+    typing 3.5s steps(40, end) infinite alternate,
+    blink-caret .75s step-end infinite;
+    
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: orange; }
+}
+
+
+h1{
+  margin-top: 500px;
+  color:white;
+
+  font-weight: bold;
+  font-size: 80px;
+}
+
+p2{
+    font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+  text-align: right;
+  margin-left: 500px;
+   max-width: 100%;
+     width: 100%;
+   justify-content: space-between;
+
+}
+
+
+
+
+.act {
+  background-color: #1c2541;
+  color: #ffffff;
+  border: 1px solid #3a506b;
+  padding: 12px 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.act:hover {
+  background-color: #ffb703;
+  color: #0b132b;
+  border-color: #ffb703;
+  transform: translateY(-2px);
+}
+
+.image-container {
+  width: 100%;
+  max-width: 600px;
+}
+
+
+
+@media (max-width: 600px) {
+  .act {
+    width: 100%;
+    text-align: left;
+  }
+}
